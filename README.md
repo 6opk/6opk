@@ -30,27 +30,6 @@
 - Actualmente construyendo mi stack: **HTML/CSS → JavaScript → React → Node/Django**
 - Aplicando lógica de desarrollo también a proyectos de trading algorítmico (Python, gestión de riesgo, backtesting)
 
-**Proyecto destacado:**
-- 📈 `botsito` — Bot de trading algorítmico multi-agente para XAU/USD (MT5): detección de régimen de mercado, trailing stop dinámico, gestión de compounding
-
----
-
-### 🛠️ Stack & Herramientas
-
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=6opk&show_icons=true&theme=radical)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=6opk&theme=radical)
-![Fullstack Progress](https://img.shields.io/badge/Fullstack%20Roadmap-In%20Progress-yellow?style=for-the-badge)
-
 ### 🎯 En qué estoy trabajando
 
 Construyendo un portafolio serio que combine desarrollo full stack con seguridad ofensiva — sin dejar de lado mi lado creativo (arte digital y música).
