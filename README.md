@@ -24,16 +24,15 @@
 
 ---
 
-### 💻 Development & Algorithmic Trading
+### 💻 Development
 
 * **Web Stack:** HTML5 / CSS3 → JavaScript → React → Node.js / Django
-* **FinTech & Trading:** Developing Python-based algorithmic trading systems with backtesting and quantitative risk management strategies.
 
 ---
 
 ### 🎯 Current Focus & Vision
 
-Building a rigorous portfolio at the intersection of offensive security and full-stack software development, while integrating creative outputs in digital art and music production.
+Building a rigorous portfolio at the intersection of offensive security and full-stack software development.
 
 ---
 
